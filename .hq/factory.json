@@ -1,0 +1,4 @@
+{
+  "test": "uv run --no-project --with-requirements requirements.txt python checks/run_all.py",
+  "merge": "squash"
+}
